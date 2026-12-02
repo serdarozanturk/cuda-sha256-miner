@@ -1,2 +1,2 @@
 # cuda-sha256-miner
-A C++ and CUDA based miner for SHA-256 algorithms.
+Lightweight educational SHA-256 Stratum miner written in C++ and CUDA
