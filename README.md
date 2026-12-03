@@ -20,7 +20,7 @@ Tested live on `dgb-sha.solopool.org` (DigiByte SHA-256):
 
 ## Building (Windows)
 
-Make sure you have the NVIDIA CUDA Toolkit (`nvcc`) and MSVC (`cl.exe`) installed, then run from a Developer Command Prompt:
+Make sure you have the NVIDIA CUDA Toolkit (`nvcc`) and MSVC (`cl.exe`) installed, then run from a PowerShell (could be a pycharm terminal):
 
 ```bash
 nvcc -O3 client.cpp mining.cu -o miner.exe -lws2_32
